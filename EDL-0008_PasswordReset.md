@@ -1,4 +1,4 @@
-EDL-0008: Add Password Reset Using Django's Built-in Tools
+EDL-0010: Add Password Reset Using Django's Built-in Tools
 Status: Proposed
 Date: 2026-12-02
 Decision owner(s): Ethan Villaver, Sean Culkin
