@@ -96,6 +96,12 @@ If a substantive decision changes, create a new EDL and reference or supersede t
 | [EDL-0005](EDL-0005_Localhost.md) | Enable Localhost Access for Local Development | Accepted |
 | [EDL-0006](EDL-0006_EstablishProjectIdentity.md) | Establish Event Volunteer Hub Project Identity and Licensing | Accepted |
 
+### Authentication and Account Security
+
+| EDL | Decision | Status |
+|:---:|---|:---:|
+| [EDL-0010](EDL-0010_PasswordReset.md) | Add Password Reset Using Django's Built-in Tools | Proposed |
+
 ## Related Repository
 
 Application repository: [event-volunteer-hub](https://github.com/Community-TOS-Projects/event-volunteer-hub)
