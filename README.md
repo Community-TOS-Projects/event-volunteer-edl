@@ -100,7 +100,7 @@ If a substantive decision changes, create a new EDL and reference or supersede t
 
 | EDL | Decision | Status |
 |:---:|---|:---:|
-| [EDL-0010](EDL-0010_PasswordReset.md) | Add Password Reset Using Django's Built-in Tools | Proposed |
+| [EDL-0010](EDL-0010_PasswordReset.md) | Add Password Reset Using Django's Built-in Tools | Accepted |
 
 ## Related Repository
 
