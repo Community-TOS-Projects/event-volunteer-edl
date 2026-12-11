@@ -1,6 +1,6 @@
 # EDL-0010: Add Password Reset Using Django's Built-in Tools
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-02
 - Decision owners: Ethan Villaver and Sean Culkin
 - Related repositories:
