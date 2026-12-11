@@ -116,6 +116,12 @@ If a substantive decision changes, create a new EDL and reference or supersede t
 | [EDL-0012](EDL-0012_SeedDefaultEventCategories.md) | Seed Default Event Categories During Database Migration | Accepted |
 
 
+### Authentication and Account Security
+
+| EDL | Decision | Status |
+|:---:|---|:---:|
+| [EDL-0010](EDL-0010_PasswordReset.md) | Add Password Reset Using Django's Built-in Tools | Accepted |
+
 ## Related Repository
 
 Application repository: [event-volunteer-hub](https://github.com/Community-TOS-Projects/event-volunteer-hub)
