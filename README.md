@@ -108,6 +108,7 @@ If a substantive decision changes, create a new EDL and reference or supersede t
 | EDL | Decision | Status |
 |---|---|---|
 | [EDL-0009](EDL-0009_RequirePostEventAttendance.md) | Require POST Requests and CSRF Protection for Event Attendance Actions | Under Review |
+| [EDL-0011](EDL-0011_CreatorOnlyEventAuthorization.md) | Enforce Creator-Only Event Authorization and Ownership Checks | Accepted |
 
 ### Setup and Initial Data
 
