@@ -1,7 +1,7 @@
 # EDL-0011: Creator-Only Event Authorization & Ownership Integrity
 
 ## Metadata
-- **Status:** Proposed
+- **Status:** Accepted
 - **Date:** 2026-12-07
 - **Decision owner(s):** Emma Celentano, Marissa Rochez
 - **Related repository, issue, or pull request:** [event-volunteer-hub](https://github.com/Community-TOS-Projects/event-volunteer-hub), Issue [#35](https://github.com/Community-TOS-Projects/event-volunteer-hub/issues/35), Pull Request [#38](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/38)
@@ -36,7 +36,7 @@ Implemented creator-only authorization checks for event editing and deletion so 
 - All events unit tests pass against the custom `Account` model and latest `main` schema without `IntegrityError` or `KeyError` regressions.
 
 ## Validation or Evidence
-- **Automated testing:** Executed `python manage.py test events` in [event-volunteer-hub#38](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/38) verifying that authorized creator edits/deletes succeed and unauthorized `GET` and `POST` requests return `403 Forbidden` without altering database state (scoped to the `events` app test suite, not the full repository suite).
+- **Automated testing:** Executed event texts in manage.py as stated in [event-volunteer-hub#38](https://github.com/Community-TOS-Projects/event-volunteer-hub/pull/38) verifying that authorized creator edits/deletes succeed and unauthorized `GET` and `POST` requests return `403 Forbidden` without altering database state (scoped to the `events` app test suite, not the full repository suite).
 - **Manual verification:** Confirmed via direct URL navigation that accessing another user's event edit or delete endpoints is blocked.
 
 ## Follow-up Work
